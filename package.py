@@ -16,7 +16,7 @@ with scope("config") as c:
 requires = [
     "clew",
     "glfw",
-    "tbb-2022.0",
+    "tbb-2022",
 ]
 
 private_build_requires = [
