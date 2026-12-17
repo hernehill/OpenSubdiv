@@ -36,7 +36,7 @@ def commands():
     env.OPENSUBDIV_ROOT_DIR = "{root}"
     env.OPENSUBDIV_LOCATION = "{root}"
 
-    env.PATH.append("{root}/lib")
+    env.LIB.append("{root}/lib")
 
 
 uuid = "repository.OpenSubdiv"
