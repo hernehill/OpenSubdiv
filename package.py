@@ -19,7 +19,9 @@ requires = [
     "tbb-2022.0",
 ]
 
-private_build_requires = []
+private_build_requires = [
+    "visual_studio",
+]
 
 variants = [
     ["python-3.11"],
@@ -33,7 +35,7 @@ def commands():
     env.OPENSUBDIV_ROOT_DIR = "{root}"
     env.OPENSUBDIV_LOCATION = "{root}"
 
-    env.PATH.append("{root}/bin")
+    env.LIB.append("{root}/lib")
     env.LD_LIBRARY_PATH.append("{root}/lib")
 
 
